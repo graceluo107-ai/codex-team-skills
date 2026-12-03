@@ -1,0 +1,6 @@
+interface:
+  display_name: "Step 3 Ad Performance Calculation"
+  short_description: "Calculate AOV, CPA, ROAS, and break-even targets"
+  default_prompt: "Use $step3-ad-performance-calculation to calculate AOV, CPA, break-even ROAS, and ad performance targets."
+policy:
+  allow_implicit_invocation: true

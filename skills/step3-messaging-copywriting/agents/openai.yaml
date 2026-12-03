@@ -1,0 +1,4 @@
+interface:
+  display_name: "Step 3 Messaging Copywriting"
+  short_description: "Create ad messaging and copywriting systems"
+  default_prompt: "Use $step3-messaging-copywriting to create Meta ad messaging, hooks, copy, and scripts for a DTC product."

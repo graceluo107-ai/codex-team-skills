@@ -1,0 +1,20 @@
+{
+  "skills": 81,
+  "file_hashes_verified": 14684,
+  "frontmatter_passed": 81,
+  "frontmatter_review": [],
+  "secret_pattern_hits": [],
+  "original_username_hits": [],
+  "modified_js_syntax_passed": [
+    "engine/materials/analyze.js",
+    "scripts/group.js",
+    "scripts/imagegen.js",
+    "scripts/poster.js",
+    "scripts/protagonist.js"
+  ],
+  "windows_full_install": 81,
+  "windows_repeat_skipped": 81,
+  "python_selected_install": 2,
+  "final_python_full_install": 81,
+  "checksum_rejects_modified_package": true
+}

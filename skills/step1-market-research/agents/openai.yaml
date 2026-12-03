@@ -1,0 +1,6 @@
+interface:
+  display_name: "Step 1 Market Research"
+  short_description: "Create first-step DTC market research reports"
+  default_prompt: "Use $step1-market-research to create a first-step market research report for a DTC product."
+policy:
+  allow_implicit_invocation: true

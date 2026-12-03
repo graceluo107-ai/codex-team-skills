@@ -1,0 +1,97 @@
+{
+  "excluded_files": [
+    {
+      "skill": "dashi-ppt",
+      "path": "project/output/https-preview/cert-meta.json",
+      "reason": "local output, credential material, cache or machine state"
+    },
+    {
+      "skill": "dashi-ppt",
+      "path": "project/output/https-preview/localhost-cert.pem",
+      "reason": "local output, credential material, cache or machine state"
+    },
+    {
+      "skill": "dashi-ppt",
+      "path": "project/output/https-preview/localhost-key.pem",
+      "reason": "local output, credential material, cache or machine state"
+    },
+    {
+      "skill": "dashi-ppt",
+      "path": "project/output/https-preview/openssl.cnf",
+      "reason": "local output, credential material, cache or machine state"
+    }
+  ],
+  "portability_changes": [
+    {
+      "skill": "last30days",
+      "path": "SKILL.md",
+      "change": "Removed machine-specific runtime paths from distribution copy only."
+    },
+    {
+      "skill": "ppt-master",
+      "path": "SKILL.md",
+      "change": "Removed machine-specific runtime paths from distribution copy only."
+    },
+    {
+      "skill": "reddit-community-builder",
+      "path": "SKILL.md",
+      "change": "Removed machine-specific runtime paths from distribution copy only."
+    },
+    {
+      "skill": "poster-design",
+      "path": "engine/materials/analyze.js",
+      "change": "Removed machine-specific runtime paths from distribution copy only."
+    },
+    {
+      "skill": "poster-design",
+      "path": "scripts/group.js",
+      "change": "Removed machine-specific runtime paths from distribution copy only."
+    },
+    {
+      "skill": "poster-design",
+      "path": "scripts/imagegen.js",
+      "change": "Removed machine-specific runtime paths from distribution copy only."
+    },
+    {
+      "skill": "poster-design",
+      "path": "scripts/poster.js",
+      "change": "Removed machine-specific runtime paths from distribution copy only."
+    },
+    {
+      "skill": "poster-design",
+      "path": "scripts/protagonist.js",
+      "change": "Removed machine-specific runtime paths from distribution copy only."
+    },
+    {
+      "skill": "market-research-reports",
+      "path": "SKILL.md",
+      "change": "Moved upstream fields into metadata for Codex validation: compatibility"
+    },
+    {
+      "skill": "workctl",
+      "path": "SKILL.md",
+      "change": "Moved upstream fields into metadata for Codex validation: cli_version"
+    },
+    {
+      "skill": "baoyu-article-illustrator",
+      "path": "SKILL.md",
+      "change": "Moved upstream fields into metadata for Codex validation: version"
+    },
+    {
+      "skill": "baoyu-image-gen",
+      "path": "SKILL.md",
+      "change": "Moved upstream fields into metadata for Codex validation: version"
+    },
+    {
+      "skill": "baoyu-infographic",
+      "path": "SKILL.md",
+      "change": "Moved upstream fields into metadata for Codex validation: version"
+    },
+    {
+      "skill": "marketing-design",
+      "path": "SKILL.md",
+      "change": "Moved upstream fields into metadata for Codex validation: argument-hint"
+    }
+  ],
+  "scope": "Installed user skills only; no Codex sessions, memory, authentication, system skills or plugin runtime."
+}

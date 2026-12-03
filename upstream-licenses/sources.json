@@ -1,0 +1,42 @@
+{
+  "coreyhaines31/marketingskills": {
+    "license": "MIT",
+    "url": "https://github.com/coreyhaines31/marketingskills/blob/main/LICENSE",
+    "file": "upstream-licenses/coreyhaines31--marketingskills.txt"
+  },
+  "Leonxlnx/taste-skill": {
+    "license": "MIT",
+    "url": "https://github.com/Leonxlnx/taste-skill/blob/main/LICENSE",
+    "file": "upstream-licenses/Leonxlnx--taste-skill.txt"
+  },
+  "affaan-m/ECC": {
+    "license": "MIT",
+    "url": "https://github.com/affaan-m/ECC/blob/main/LICENSE",
+    "file": "upstream-licenses/affaan-m--ECC.txt"
+  },
+  "JimLiu/baoyu-skills": {
+    "license": "MIT",
+    "url": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+    "file": "upstream-licenses/JimLiu--baoyu-skills.txt"
+  },
+  "msitarzewski/agency-agents": {
+    "license": "MIT",
+    "url": "https://github.com/msitarzewski/agency-agents/blob/main/LICENSE",
+    "file": "upstream-licenses/msitarzewski--agency-agents.txt"
+  },
+  "vanducng/skills": {
+    "license": "MIT",
+    "url": "https://github.com/vanducng/skills/blob/main/LICENSE",
+    "file": "upstream-licenses/vanducng--skills.txt"
+  },
+  "pimenov/codex-image-prompting-skill": {
+    "license": "NOASSERTION",
+    "url": "https://github.com/pimenov/codex-image-prompting-skill/blob/main/LICENSE",
+    "file": "upstream-licenses/pimenov--codex-image-prompting-skill.txt"
+  },
+  "chuspeeism/dashi-ppt-skill": {
+    "license": "AGPL-3.0",
+    "url": "https://github.com/chuspeeism/dashi-ppt-skill/blob/main/LICENSE",
+    "file": "upstream-licenses/chuspeeism--dashi-ppt-skill.txt"
+  }
+}

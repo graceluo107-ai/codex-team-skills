@@ -1,0 +1,6 @@
+interface:
+  display_name: "Step 5 Advantage+ Setting"
+  short_description: "Create Meta Advantage+ campaign settings guidance"
+  default_prompt: "Use $step5-advantage-plus-setting to create Meta Advantage+ setup, budget, audience, creative, and launch guidance."
+policy:
+  allow_implicit_invocation: true

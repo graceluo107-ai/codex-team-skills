@@ -1,0 +1,6 @@
+interface:
+  display_name: "Meta Ads 5-Step Workflow"
+  short_description: "Run Meta ads 5-step workflow with approval gates"
+  default_prompt: "Use $meta-ads-5-step-workflow to run the Meta ads 5-step workflow and wait for my confirmation after each step."
+policy:
+  allow_implicit_invocation: true

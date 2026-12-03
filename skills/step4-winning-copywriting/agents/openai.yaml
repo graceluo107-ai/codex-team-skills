@@ -1,0 +1,6 @@
+interface:
+  display_name: "Step 4 Winning Copywriting"
+  short_description: "Create high-converting Meta ad copy and hooks"
+  default_prompt: "Use $step4-winning-copywriting to create winning Meta ad copy, hooks, CTAs, and short-video scripts."
+policy:
+  allow_implicit_invocation: true

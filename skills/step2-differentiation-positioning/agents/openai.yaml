@@ -1,0 +1,6 @@
+interface:
+  display_name: "Step 2 Differentiation Positioning"
+  short_description: "Create second-step differentiation positioning reports"
+  default_prompt: "Use $step2-differentiation-positioning to create a second-step differentiation positioning report for a DTC product."
+policy:
+  allow_implicit_invocation: true

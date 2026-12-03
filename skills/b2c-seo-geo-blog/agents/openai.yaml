@@ -1,0 +1,7 @@
+interface:
+  display_name: "B2C SEO+GEO Blog"
+  short_description: "Plan and write B2C SEO+GEO content systems."
+  default_prompt: "Use $b2c-seo-geo-blog to create a B2C SEO+GEO keyword map, blog brief, and publishable draft for an independent-site product keyword."
+
+policy:
+  allow_implicit_invocation: true
