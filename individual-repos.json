@@ -6,7 +6,8 @@
     "url": "https://github.com/graceluo107-ai/skill-ab-testing",
     "download": "https://github.com/graceluo107-ai/skill-ab-testing/archive/refs/heads/main.zip",
     "description": "A/B 测试与增长实验：制定测试假设；选择成功指标；规划样本量和停止条件。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-ab-testing/archive/refs/heads/main.zip"
   },
   {
     "folder": "ad-creative",
@@ -15,7 +16,8 @@
     "url": "https://github.com/graceluo107-ai/skill-ad-creative",
     "download": "https://github.com/graceluo107-ai/skill-ad-creative/archive/refs/heads/main.zip",
     "description": "广告素材文案创作：生成多组标题和正文；按角度拆分素材；整理创意测试矩阵。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-ad-creative/archive/refs/heads/main.zip"
   },
   {
     "folder": "ads",
@@ -24,7 +26,8 @@
     "url": "https://github.com/graceluo107-ai/skill-ads",
     "download": "https://github.com/graceluo107-ai/skill-ads/archive/refs/heads/main.zip",
     "description": "多平台付费广告策略：规划渠道、受众和预算；分析 CPA/ROAS；提出账户优化建议。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-ads/archive/refs/heads/main.zip"
   },
   {
     "folder": "ai-seo",
@@ -33,7 +36,8 @@
     "url": "https://github.com/graceluo107-ai/skill-ai-seo",
     "download": "https://github.com/graceluo107-ai/skill-ai-seo/archive/refs/heads/main.zip",
     "description": "AI 搜索与 GEO 优化：分析 AI 搜索引用机会；改善答案结构；规划可被引用的证据内容。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-ai-seo/archive/refs/heads/main.zip"
   },
   {
     "folder": "analytics",
@@ -42,7 +46,8 @@
     "url": "https://github.com/graceluo107-ai/skill-analytics",
     "download": "https://github.com/graceluo107-ai/skill-analytics/archive/refs/heads/main.zip",
     "description": "网站分析与事件测量：设计 GA4 事件；梳理漏斗；核对 UTM 和测量方案。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-analytics/archive/refs/heads/main.zip"
   },
   {
     "folder": "aso",
@@ -51,7 +56,8 @@
     "url": "https://github.com/graceluo107-ai/skill-aso",
     "download": "https://github.com/graceluo107-ai/skill-aso/archive/refs/heads/main.zip",
     "description": "应用商店 ASO 优化：优化应用标题和关键词；评审商店截图；改善下载转化表达。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-aso/archive/refs/heads/main.zip"
   },
   {
     "folder": "attribution",
@@ -60,7 +66,8 @@
     "url": "https://github.com/graceluo107-ai/skill-attribution",
     "download": "https://github.com/graceluo107-ai/skill-attribution/archive/refs/heads/main.zip",
     "description": "营销归因与渠道贡献：比较归因模型；解释平台差异；评估渠道对收入的贡献。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-attribution/archive/refs/heads/main.zip"
   },
   {
     "folder": "b2c-seo-geo-blog",
@@ -69,7 +76,8 @@
     "url": "https://github.com/graceluo107-ai/skill-b2c-seo-geo-blog",
     "download": "https://github.com/graceluo107-ai/skill-b2c-seo-geo-blog/archive/refs/heads/main.zip",
     "description": "B2C 电商 SEO/GEO 博客：规划购买意图文章；组织选购指南和 FAQ；编写元数据与内链方案。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-b2c-seo-geo-blog/archive/refs/heads/main.zip"
   },
   {
     "folder": "churn-prevention",
@@ -78,7 +86,8 @@
     "url": "https://github.com/graceluo107-ai/skill-churn-prevention",
     "download": "https://github.com/graceluo107-ai/skill-churn-prevention/archive/refs/heads/main.zip",
     "description": "流失预防与挽回：分析取消原因；设计留存和暂停方案；规划扣款失败挽回。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-churn-prevention/archive/refs/heads/main.zip"
   },
   {
     "folder": "co-marketing",
@@ -87,7 +96,8 @@
     "url": "https://github.com/graceluo107-ai/skill-co-marketing",
     "download": "https://github.com/graceluo107-ai/skill-co-marketing/archive/refs/heads/main.zip",
     "description": "联合营销与合作伙伴：筛选合作对象；设计联合活动；明确双方价值和分工。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-co-marketing/archive/refs/heads/main.zip"
   },
   {
     "folder": "cold-email",
@@ -96,7 +106,8 @@
     "url": "https://github.com/graceluo107-ai/skill-cold-email",
     "download": "https://github.com/graceluo107-ai/skill-cold-email/archive/refs/heads/main.zip",
     "description": "B2B 冷邮件与跟进：编写首封开发信；设计跟进节奏；建议发送和回复处理。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-cold-email/archive/refs/heads/main.zip"
   },
   {
     "folder": "community-marketing",
@@ -105,7 +116,8 @@
     "url": "https://github.com/graceluo107-ai/skill-community-marketing",
     "download": "https://github.com/graceluo107-ai/skill-community-marketing/archive/refs/heads/main.zip",
     "description": "社群营销与运营：规划社群定位；设计参与活动；建立成员反馈和增长机制。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-community-marketing/archive/refs/heads/main.zip"
   },
   {
     "folder": "competitor-profiling",
@@ -114,7 +126,8 @@
     "url": "https://github.com/graceluo107-ai/skill-competitor-profiling",
     "download": "https://github.com/graceluo107-ai/skill-competitor-profiling/archive/refs/heads/main.zip",
     "description": "竞品网站画像：研究竞品网站；整理产品与定位；比较营销和转化路径。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-competitor-profiling/archive/refs/heads/main.zip"
   },
   {
     "folder": "competitors",
@@ -123,7 +136,8 @@
     "url": "https://github.com/graceluo107-ai/skill-competitors",
     "download": "https://github.com/graceluo107-ai/skill-competitors/archive/refs/heads/main.zip",
     "description": "竞品对比与替代页面：规划 vs 和 alternative 页面；组织差异化证据；撰写买家对比内容。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-competitors/archive/refs/heads/main.zip"
   },
   {
     "folder": "content-strategy",
@@ -132,7 +146,8 @@
     "url": "https://github.com/graceluo107-ai/skill-content-strategy",
     "download": "https://github.com/graceluo107-ai/skill-content-strategy/archive/refs/heads/main.zip",
     "description": "内容策略与选题规划：确定内容支柱；设计主题集群；安排选题优先级。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-content-strategy/archive/refs/heads/main.zip"
   },
   {
     "folder": "conversion-tracking",
@@ -141,7 +156,8 @@
     "url": "https://github.com/graceluo107-ai/skill-conversion-tracking",
     "download": "https://github.com/graceluo107-ai/skill-conversion-tracking/archive/refs/heads/main.zip",
     "description": "广告转化追踪核对：设计购买和表单追踪；检查 Pixel/CAPI/GTM；核对事件是否正确传送。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-conversion-tracking/archive/refs/heads/main.zip"
   },
   {
     "folder": "copy-editing",
@@ -150,7 +166,8 @@
     "url": "https://github.com/graceluo107-ai/skill-copy-editing",
     "download": "https://github.com/graceluo107-ai/skill-copy-editing/archive/refs/heads/main.zip",
     "description": "营销文案校改：检查表达和逻辑；压缩冗余内容；统一语气与事实口径。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-copy-editing/archive/refs/heads/main.zip"
   },
   {
     "folder": "copywriting",
@@ -159,7 +176,8 @@
     "url": "https://github.com/graceluo107-ai/skill-copywriting",
     "download": "https://github.com/graceluo107-ai/skill-copywriting/archive/refs/heads/main.zip",
     "description": "网站与落地页文案：梳理价值主张；编写标题、卖点和 CTA；安排页面信息层级。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-copywriting/archive/refs/heads/main.zip"
   },
   {
     "folder": "cro",
@@ -168,7 +186,8 @@
     "url": "https://github.com/graceluo107-ai/skill-cro",
     "download": "https://github.com/graceluo107-ai/skill-cro/archive/refs/heads/main.zip",
     "description": "页面转化率优化：诊断页面阻力；检查购买路径；提出有优先级的改进和实验。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-cro/archive/refs/heads/main.zip"
   },
   {
     "folder": "customer-research",
@@ -177,7 +196,8 @@
     "url": "https://github.com/graceluo107-ai/skill-customer-research",
     "download": "https://github.com/graceluo107-ai/skill-customer-research/archive/refs/heads/main.zip",
     "description": "消费者研究与评论分析：分析访谈和评论；识别购买动机及顾虑；提炼用户用语。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-customer-research/archive/refs/heads/main.zip"
   },
   {
     "folder": "dashi-ppt",
@@ -186,7 +206,8 @@
     "url": "https://github.com/graceluo107-ai/skill-dashi-ppt",
     "download": "https://github.com/graceluo107-ai/skill-dashi-ppt/archive/refs/heads/main.zip",
     "description": "Dashi PPT 演示制作：按视觉主题生成 HTML 演示；编辑页面；按工具能力导出 PPTX/PDF。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-dashi-ppt/archive/refs/heads/main.zip"
   },
   {
     "folder": "design-taste-frontend",
@@ -195,7 +216,8 @@
     "url": "https://github.com/graceluo107-ai/skill-design-taste-frontend",
     "download": "https://github.com/graceluo107-ai/skill-design-taste-frontend/archive/refs/heads/main.zip",
     "description": "高质感前端与落地页设计：判断设计方向；优化排版、配色和交互；实现响应式前端。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-design-taste-frontend/archive/refs/heads/main.zip"
   },
   {
     "folder": "design-to-motion",
@@ -204,7 +226,8 @@
     "url": "https://github.com/graceluo107-ai/skill-design-to-motion",
     "download": "https://github.com/graceluo107-ai/skill-design-to-motion/archive/refs/heads/main.zip",
     "description": "静态设计转动效展示：还原静态视觉；设计进入和内容动效；按环境导出视频或 GIF。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-design-to-motion/archive/refs/heads/main.zip"
   },
   {
     "folder": "directory-submissions",
@@ -213,7 +236,8 @@
     "url": "https://github.com/graceluo107-ai/skill-directory-submissions",
     "download": "https://github.com/graceluo107-ai/skill-directory-submissions/archive/refs/heads/main.zip",
     "description": "产品目录收录与提交：寻找相关目录；整理提交资料；安排收录优先级和跟踪。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-directory-submissions/archive/refs/heads/main.zip"
   },
   {
     "folder": "dtc-market-research",
@@ -222,7 +246,8 @@
     "url": "https://github.com/graceluo107-ai/skill-dtc-market-research",
     "download": "https://github.com/graceluo107-ai/skill-dtc-market-research/archive/refs/heads/main.zip",
     "description": "跨境 DTC 选品调研：研究市场与竞品；分析痛点和利润假设；梳理合规、营销和物流。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-dtc-market-research/archive/refs/heads/main.zip"
   },
   {
     "folder": "emails",
@@ -231,7 +256,8 @@
     "url": "https://github.com/graceluo107-ai/skill-emails",
     "download": "https://github.com/graceluo107-ai/skill-emails/archive/refs/heads/main.zip",
     "description": "电商与产品邮件流程：编写欢迎和弃购邮件；设计购买后触达；安排生命周期节奏。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-emails/archive/refs/heads/main.zip"
   },
   {
     "folder": "events",
@@ -240,7 +266,8 @@
     "url": "https://github.com/graceluo107-ai/skill-events",
     "download": "https://github.com/graceluo107-ai/skill-events/archive/refs/heads/main.zip",
     "description": "活动与线上研讨会营销：规划活动主题；设计报名和提醒；安排会后跟进。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-events/archive/refs/heads/main.zip"
   },
   {
     "folder": "free-tools",
@@ -249,7 +276,8 @@
     "url": "https://github.com/graceluo107-ai/skill-free-tools",
     "download": "https://github.com/graceluo107-ai/skill-free-tools/archive/refs/heads/main.zip",
     "description": "免费工具获客策划：寻找工具型获客机会；评估价值与开发范围；规划搜索和线索收集。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-free-tools/archive/refs/heads/main.zip"
   },
   {
     "folder": "image",
@@ -258,7 +286,8 @@
     "url": "https://github.com/graceluo107-ai/skill-image",
     "download": "https://github.com/graceluo107-ai/skill-image/archive/refs/heads/main.zip",
     "description": "营销图片策划与制作：组织产品和社交视觉；规划构图与文案；调用可用图片工具。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-image/archive/refs/heads/main.zip"
   },
   {
     "folder": "independent-site-seo-geo",
@@ -267,7 +296,8 @@
     "url": "https://github.com/graceluo107-ai/skill-independent-site-seo-geo",
     "download": "https://github.com/graceluo107-ai/skill-independent-site-seo-geo/archive/refs/heads/main.zip",
     "description": "独立站 SEO/GEO 执行体系：诊断站点结构；映射关键词到页面；制定内容、内链和执行计划。含中文说明、示例和单独安装器。",
-    "published": true
+    "published": true,
+    "standalone_zip": "https://github.com/graceluo107-ai/skill-independent-site-seo-geo/archive/refs/heads/main.zip"
   },
   {
     "folder": "influencer-marketing",
@@ -276,7 +306,8 @@
     "url": "https://github.com/graceluo107-ai/skill-influencer-marketing",
     "download": "https://github.com/graceluo107-ai/skill-influencer-marketing/archive/refs/heads/main.zip",
     "description": "达人与创作者合作：筛选创作者；设计合作简报；明确披露与效果衡量。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-influencer-marketing.zip"
   },
   {
     "folder": "landing-page-design",
@@ -285,7 +316,8 @@
     "url": "https://github.com/graceluo107-ai/skill-landing-page-design",
     "download": "https://github.com/graceluo107-ai/skill-landing-page-design/archive/refs/heads/main.zip",
     "description": "落地页结构与视觉设计：梳理页面目标；设计转化文案和区块；落实布局与视觉规则。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-landing-page-design.zip"
   },
   {
     "folder": "last30days",
@@ -294,7 +326,8 @@
     "url": "https://github.com/graceluo107-ai/skill-last30days",
     "download": "https://github.com/graceluo107-ai/skill-last30days/archive/refs/heads/main.zip",
     "description": "近 30 天热点与用户讨论研究：研究近期话题；归纳真实讨论；区分新近证据和过时信息。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-last30days.zip"
   },
   {
     "folder": "launch",
@@ -303,7 +336,8 @@
     "url": "https://github.com/graceluo107-ai/skill-launch",
     "download": "https://github.com/graceluo107-ai/skill-launch/archive/refs/heads/main.zip",
     "description": "新品与功能发布策划：设计发布阶段；安排渠道和素材；制定发布后跟进。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-launch.zip"
   },
   {
     "folder": "lead-magnets",
@@ -312,7 +346,8 @@
     "url": "https://github.com/graceluo107-ai/skill-lead-magnets",
     "download": "https://github.com/graceluo107-ai/skill-lead-magnets/archive/refs/heads/main.zip",
     "description": "留资资料与引流赠品：选择资料主题；设计下载价值；规划获取和后续触达。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-lead-magnets.zip"
   },
   {
     "folder": "link-building",
@@ -321,7 +356,8 @@
     "url": "https://github.com/graceluo107-ai/skill-link-building",
     "download": "https://github.com/graceluo107-ai/skill-link-building/archive/refs/heads/main.zip",
     "description": "外链与第三方提及建设：寻找相关链接机会；设计可引用资产；安排外联和效果追踪。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-link-building.zip"
   },
   {
     "folder": "market-research",
@@ -330,7 +366,8 @@
     "url": "https://github.com/graceluo107-ai/skill-market-research",
     "download": "https://github.com/graceluo107-ai/skill-market-research/archive/refs/heads/main.zip",
     "description": "通用市场与行业研究：定义研究问题；比较市场与竞争；整理有来源的决策证据。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-market-research.zip"
   },
   {
     "folder": "market-research-reports",
@@ -339,7 +376,8 @@
     "url": "https://github.com/graceluo107-ai/skill-market-research-reports",
     "download": "https://github.com/graceluo107-ai/skill-market-research-reports/archive/refs/heads/main.zip",
     "description": "可追溯市场研究报告：建立来源清单；区分事实和假设；制作市场规模与敏感性情景。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-market-research-reports.zip"
   },
   {
     "folder": "marketing-council",
@@ -348,7 +386,8 @@
     "url": "https://github.com/graceluo107-ai/skill-marketing-council",
     "download": "https://github.com/graceluo107-ai/skill-marketing-council/archive/refs/heads/main.zip",
     "description": "营销策略多视角评审：模拟不同营销思想的评审视角；讨论取舍；整理行动建议。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-marketing-council.zip"
   },
   {
     "folder": "marketing-ideas",
@@ -357,7 +396,8 @@
     "url": "https://github.com/graceluo107-ai/skill-marketing-ideas",
     "download": "https://github.com/graceluo107-ai/skill-marketing-ideas/archive/refs/heads/main.zip",
     "description": "营销与增长创意：提出适合产品的渠道想法；比较投入和回报假设；筛选可测试行动。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-marketing-ideas.zip"
   },
   {
     "folder": "marketing-loops",
@@ -366,7 +406,8 @@
     "url": "https://github.com/graceluo107-ai/skill-marketing-loops",
     "download": "https://github.com/graceluo107-ai/skill-marketing-loops/archive/refs/heads/main.zip",
     "description": "可重复营销工作流：设计周期性营销流程；明确输入和检查点；规划反馈与迭代。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-marketing-loops.zip"
   },
   {
     "folder": "marketing-plan",
@@ -375,7 +416,8 @@
     "url": "https://github.com/graceluo107-ai/skill-marketing-plan",
     "download": "https://github.com/graceluo107-ai/skill-marketing-plan/archive/refs/heads/main.zip",
     "description": "综合营销计划：梳理目标和受众；安排渠道与资源；制定阶段性执行和指标。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-marketing-plan.zip"
   },
   {
     "folder": "marketing-psychology",
@@ -384,7 +426,8 @@
     "url": "https://github.com/graceluo107-ai/skill-marketing-psychology",
     "download": "https://github.com/graceluo107-ai/skill-marketing-psychology/archive/refs/heads/main.zip",
     "description": "营销心理与购买决策：分析购买障碍；应用行为学原则；设计可验证的表达和呈现。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-marketing-psychology.zip"
   },
   {
     "folder": "meta-ads-5-step-workflow",
@@ -393,7 +436,8 @@
     "url": "https://github.com/graceluo107-ai/skill-meta-ads-5-step-workflow",
     "download": "https://github.com/graceluo107-ai/skill-meta-ads-5-step-workflow/archive/refs/heads/main.zip",
     "description": "Meta 投流五步法总控：依次组织调研、定位、算账、文案和设置；每步单独输出；逐步确认推进。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-meta-ads-5-step-workflow.zip"
   },
   {
     "folder": "offers",
@@ -402,7 +446,8 @@
     "url": "https://github.com/graceluo107-ai/skill-offers",
     "download": "https://github.com/graceluo107-ai/skill-offers/archive/refs/heads/main.zip",
     "description": "销售方案与价值组合：梳理价值主张；规划优惠、组合和保障；比较方案表达。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-offers.zip"
   },
   {
     "folder": "onboarding",
@@ -411,7 +456,8 @@
     "url": "https://github.com/graceluo107-ai/skill-onboarding",
     "download": "https://github.com/graceluo107-ai/skill-onboarding/archive/refs/heads/main.zip",
     "description": "新用户引导与激活：诊断首次使用障碍；设计关键引导；缩短达成价值的步骤。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-onboarding.zip"
   },
   {
     "folder": "paywalls",
@@ -420,7 +466,8 @@
     "url": "https://github.com/graceluo107-ai/skill-paywalls",
     "download": "https://github.com/graceluo107-ai/skill-paywalls/archive/refs/heads/main.zip",
     "description": "订阅升级与付费墙：分析升级动机；设计套餐限制表达；优化试用到付费流程。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-paywalls.zip"
   },
   {
     "folder": "popups",
@@ -429,7 +476,8 @@
     "url": "https://github.com/graceluo107-ai/skill-popups",
     "download": "https://github.com/graceluo107-ai/skill-popups/archive/refs/heads/main.zip",
     "description": "弹窗与留资浮层：选择触发场景；编写弹窗文案；评估干扰与转化取舍。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-popups.zip"
   },
   {
     "folder": "ppt-master",
@@ -438,7 +486,8 @@
     "url": "https://github.com/graceluo107-ai/skill-ppt-master",
     "download": "https://github.com/graceluo107-ai/skill-ppt-master/archive/refs/heads/main.zip",
     "description": "PPT 制作、重建与模板填充：生成和美化演示；重建页面视觉；按工作流填充原生 PPTX 模板。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-ppt-master.zip"
   },
   {
     "folder": "pricing",
@@ -447,7 +496,8 @@
     "url": "https://github.com/graceluo107-ai/skill-pricing",
     "download": "https://github.com/graceluo107-ai/skill-pricing/archive/refs/heads/main.zip",
     "description": "定价与套餐策略：研究定价依据；比较套餐和价值指标；分析价格测试方案。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-pricing.zip"
   },
   {
     "folder": "product-marketing",
@@ -456,7 +506,8 @@
     "url": "https://github.com/graceluo107-ai/skill-product-marketing",
     "download": "https://github.com/graceluo107-ai/skill-product-marketing/archive/refs/heads/main.zip",
     "description": "产品营销背景与定位档案：整理 ICP 和价值主张；统一品牌语气；维护可供其他技能使用的背景文档。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-product-marketing.zip"
   },
   {
     "folder": "programmatic-seo",
@@ -465,7 +516,8 @@
     "url": "https://github.com/graceluo107-ai/skill-programmatic-seo",
     "download": "https://github.com/graceluo107-ai/skill-programmatic-seo/archive/refs/heads/main.zip",
     "description": "规模化程序化 SEO：设计页面模板；组织结构化数据；评估批量页面的差异和质量。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-programmatic-seo.zip"
   },
   {
     "folder": "prospecting",
@@ -474,7 +526,8 @@
     "url": "https://github.com/graceluo107-ai/skill-prospecting",
     "download": "https://github.com/graceluo107-ai/skill-prospecting/archive/refs/heads/main.zip",
     "description": "销售线索寻找与筛选：定义理想客户；研究候选企业；整理可追溯的线索和优先级。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-prospecting.zip"
   },
   {
     "folder": "public-relations",
@@ -483,7 +536,8 @@
     "url": "https://github.com/graceluo107-ai/skill-public-relations",
     "download": "https://github.com/graceluo107-ai/skill-public-relations/archive/refs/heads/main.zip",
     "description": "公关与媒体传播：提炼新闻角度；研究媒体对象；编写有事实支持的媒体材料。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-public-relations.zip"
   },
   {
     "folder": "reddit-community-builder",
@@ -492,7 +546,8 @@
     "url": "https://github.com/graceluo107-ai/skill-reddit-community-builder",
     "download": "https://github.com/graceluo107-ai/skill-reddit-community-builder/archive/refs/heads/main.zip",
     "description": "Reddit 社区参与运营：研究社区规则；规划有帮助的参与；准备教育帖、评论和 AMA。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-reddit-community-builder.zip"
   },
   {
     "folder": "reddit-posts",
@@ -501,7 +556,8 @@
     "url": "https://github.com/graceluo107-ai/skill-reddit-posts",
     "download": "https://github.com/graceluo107-ai/skill-reddit-posts/archive/refs/heads/main.zip",
     "description": "Reddit 帖子与评论写作：适配社区语气；起草帖子和评论；检查内容价值和规则。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-reddit-posts.zip"
   },
   {
     "folder": "referrals",
@@ -510,7 +566,8 @@
     "url": "https://github.com/graceluo107-ai/skill-referrals",
     "download": "https://github.com/graceluo107-ai/skill-referrals/archive/refs/heads/main.zip",
     "description": "推荐与联盟增长计划：设计推荐奖励；规划双边激励；安排防滥用和效果衡量。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-referrals.zip"
   },
   {
     "folder": "reverse-engineer-marketing",
@@ -519,7 +576,8 @@
     "url": "https://github.com/graceluo107-ai/skill-reverse-engineer-marketing",
     "download": "https://github.com/graceluo107-ai/skill-reverse-engineer-marketing/archive/refs/heads/main.zip",
     "description": "竞品增长路径拆解：重建公开增长路径；识别渠道和关键动作；区分证据与推测。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-reverse-engineer-marketing.zip"
   },
   {
     "folder": "revops",
@@ -528,7 +586,8 @@
     "url": "https://github.com/graceluo107-ai/skill-revops",
     "download": "https://github.com/graceluo107-ai/skill-revops/archive/refs/heads/main.zip",
     "description": "营收运营与线索交接：定义线索阶段；安排评分和分配；核对营销与销售交接。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-revops.zip"
   },
   {
     "folder": "sales-enablement",
@@ -537,7 +596,8 @@
     "url": "https://github.com/graceluo107-ai/skill-sales-enablement",
     "download": "https://github.com/graceluo107-ai/skill-sales-enablement/archive/refs/heads/main.zip",
     "description": "销售资料与异议处理：编写销售单页和提案；整理常见异议；准备演示与沟通材料。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-sales-enablement.zip"
   },
   {
     "folder": "schema",
@@ -546,7 +606,8 @@
     "url": "https://github.com/graceluo107-ai/skill-schema",
     "download": "https://github.com/graceluo107-ai/skill-schema/archive/refs/heads/main.zip",
     "description": "网站结构化数据：选择适用 schema；核对字段和页面事实；起草和检查 JSON-LD。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-schema.zip"
   },
   {
     "folder": "seo-audit",
@@ -555,7 +616,8 @@
     "url": "https://github.com/graceluo107-ai/skill-seo-audit",
     "download": "https://github.com/graceluo107-ai/skill-seo-audit/archive/refs/heads/main.zip",
     "description": "网站 SEO 审核：检查技术和页面问题；分析索引与内容；安排修复优先级。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-seo-audit.zip"
   },
   {
     "folder": "signup",
@@ -564,7 +626,8 @@
     "url": "https://github.com/graceluo107-ai/skill-signup",
     "download": "https://github.com/graceluo107-ai/skill-signup/archive/refs/heads/main.zip",
     "description": "注册与试用转化优化：诊断表单阻力；改进注册文案；规划减少流失的实验。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-signup.zip"
   },
   {
     "folder": "site-architecture",
@@ -573,7 +636,8 @@
     "url": "https://github.com/graceluo107-ai/skill-site-architecture",
     "download": "https://github.com/graceluo107-ai/skill-site-architecture/archive/refs/heads/main.zip",
     "description": "网站架构与页面层级：规划栏目和页面层级；安排 URL；设计内部链接关系。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-site-architecture.zip"
   },
   {
     "folder": "sms",
@@ -582,7 +646,8 @@
     "url": "https://github.com/graceluo107-ai/skill-sms",
     "download": "https://github.com/graceluo107-ai/skill-sms/archive/refs/heads/main.zip",
     "description": "短信与 WhatsApp 营销：设计触达流程；编写简短消息；规划退订和许可要求。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-sms.zip"
   },
   {
     "folder": "social",
@@ -591,7 +656,8 @@
     "url": "https://github.com/graceluo107-ai/skill-social",
     "download": "https://github.com/graceluo107-ai/skill-social/archive/refs/heads/main.zip",
     "description": "多平台社交内容运营：规划选题日历；适配平台表达；起草帖文和互动内容。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-social.zip"
   },
   {
     "folder": "step1-market-research",
@@ -600,7 +666,8 @@
     "url": "https://github.com/graceluo107-ai/skill-step1-market-research",
     "download": "https://github.com/graceluo107-ai/skill-step1-market-research/archive/refs/heads/main.zip",
     "description": "Meta 第一步：市场调查：研究市场和竞品；挖掘评论与痛点；寻找首批素材角度。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-step1-market-research.zip"
   },
   {
     "folder": "step2-differentiation-positioning",
@@ -609,7 +676,8 @@
     "url": "https://github.com/graceluo107-ai/skill-step2-differentiation-positioning",
     "download": "https://github.com/graceluo107-ai/skill-step2-differentiation-positioning/archive/refs/heads/main.zip",
     "description": "Meta 第二步：差异化定位：基于调研提炼差异；研究客户回避心理；组织信息优先级。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-step2-differentiation-positioning.zip"
   },
   {
     "folder": "step3-ad-performance-calculation",
@@ -618,7 +686,8 @@
     "url": "https://github.com/graceluo107-ai/skill-step3-ad-performance-calculation",
     "download": "https://github.com/graceluo107-ai/skill-step3-ad-performance-calculation/archive/refs/heads/main.zip",
     "description": "Meta 第三步：广告盈亏计算：计算 AOV 和盈亏平衡 ROAS；评估 CPA/CAC；分析利润与预算。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-step3-ad-performance-calculation.zip"
   },
   {
     "folder": "step3-messaging-copywriting",
@@ -627,7 +696,8 @@
     "url": "https://github.com/graceluo107-ai/skill-step3-messaging-copywriting",
     "download": "https://github.com/graceluo107-ai/skill-step3-messaging-copywriting/archive/refs/heads/main.zip",
     "description": "Messaging 文案系统：把调研和定位转成信息；编写 hooks 和广告文案；规划文案测试。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-step3-messaging-copywriting.zip"
   },
   {
     "folder": "step4-winning-copywriting",
@@ -636,7 +706,8 @@
     "url": "https://github.com/graceluo107-ai/skill-step4-winning-copywriting",
     "download": "https://github.com/graceluo107-ai/skill-step4-winning-copywriting/archive/refs/heads/main.zip",
     "description": "Meta 第四步：广告文案：组织需求共鸣和卖点证据；编写正文、标题和 CTA；设计素材脚本。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-step4-winning-copywriting.zip"
   },
   {
     "folder": "step5-advantage-plus-setting",
@@ -645,7 +716,8 @@
     "url": "https://github.com/graceluo107-ai/skill-step5-advantage-plus-setting",
     "download": "https://github.com/graceluo107-ai/skill-step5-advantage-plus-setting/archive/refs/heads/main.zip",
     "description": "Meta 第五步：Advantage+ 设置：规划受众、版位和预算；核对 Pixel/CAPI；整理设置与优化步骤。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-step5-advantage-plus-setting.zip"
   },
   {
     "folder": "video",
@@ -654,7 +726,8 @@
     "url": "https://github.com/graceluo107-ai/skill-video",
     "download": "https://github.com/graceluo107-ai/skill-video/archive/refs/heads/main.zip",
     "description": "营销视频策划与制作：编写视频结构；选择可用视频工具；组织生成或程序化制作。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-video.zip"
   },
   {
     "folder": "workctl",
@@ -663,7 +736,8 @@
     "url": "https://github.com/graceluo107-ai/skill-workctl",
     "download": "https://github.com/graceluo107-ai/skill-workctl/archive/refs/heads/main.zip",
     "description": "Work Agent 商家运营工具：发现当前可用命令；查询经营工具；按实时 schema 执行业务操作。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-workctl.zip"
   },
   {
     "folder": "baoyu-article-illustrator",
@@ -672,7 +746,8 @@
     "url": "https://github.com/graceluo107-ai/skill-baoyu-article-illustrator",
     "download": "https://github.com/graceluo107-ai/skill-baoyu-article-illustrator/archive/refs/heads/main.zip",
     "description": "文章配图规划：分析文章结构；确定配图位置；选择插图类型和视觉方向。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-baoyu-article-illustrator.zip"
   },
   {
     "folder": "baoyu-image-gen",
@@ -681,7 +756,8 @@
     "url": "https://github.com/graceluo107-ai/skill-baoyu-image-gen",
     "download": "https://github.com/graceluo107-ai/skill-baoyu-image-gen/archive/refs/heads/main.zip",
     "description": "多服务 AI 图片生成：整理生图提示；使用参考图；按已配置服务生成图片。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-baoyu-image-gen.zip"
   },
   {
     "folder": "baoyu-infographic",
@@ -690,7 +766,8 @@
     "url": "https://github.com/graceluo107-ai/skill-baoyu-infographic",
     "download": "https://github.com/graceluo107-ai/skill-baoyu-infographic/archive/refs/heads/main.zip",
     "description": "信息图与知识可视化：组织信息层级；选择布局与视觉风格；制作易读的信息图。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-baoyu-infographic.zip"
   },
   {
     "folder": "codex-image-prompting",
@@ -699,7 +776,8 @@
     "url": "https://github.com/graceluo107-ai/skill-codex-image-prompting",
     "download": "https://github.com/graceluo107-ai/skill-codex-image-prompting/archive/refs/heads/main.zip",
     "description": "Codex 图片提示词优化：明确视觉需求；把想法整理成清晰提示词；使用可用原生工具生图或编辑。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-codex-image-prompting.zip"
   },
   {
     "folder": "marketing-design",
@@ -708,7 +786,8 @@
     "url": "https://github.com/graceluo107-ai/skill-marketing-design",
     "download": "https://github.com/graceluo107-ai/skill-marketing-design/archive/refs/heads/main.zip",
     "description": "品牌营销视觉素材：规划品牌视觉；制作 Logo 或宣传视觉；组织多用途品牌素材。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-marketing-design.zip"
   },
   {
     "folder": "poster-design",
@@ -717,7 +796,8 @@
     "url": "https://github.com/graceluo107-ai/skill-poster-design",
     "download": "https://github.com/graceluo107-ai/skill-poster-design/archive/refs/heads/main.zip",
     "description": "互动与动效海报：建立海报视觉方向；实现 HTML/SVG；组织交互和动效。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-poster-design.zip"
   },
   {
     "folder": "poster-generator",
@@ -726,6 +806,7 @@
     "url": "https://github.com/graceluo107-ai/skill-poster-generator",
     "download": "https://github.com/graceluo107-ai/skill-poster-generator/archive/refs/heads/main.zip",
     "description": "产品与活动海报生成：整理海报信息；设计构图和视觉层级；生成宣传海报。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": false,
+    "standalone_zip": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-poster-generator.zip"
   }
 ]

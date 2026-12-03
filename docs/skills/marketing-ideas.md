@@ -1,10 +1,10 @@
 # 营销与增长创意
 
-独立仓库尚待 GitHub 创建限流解除；以下独立仓库链接上线后生效。当前可从 [团队合集](https://github.com/graceluo107-ai/codex-team-skills) 下载 ZIP 并解压，在合集目录只安装本项：
+**单项安装包已上传，可立即下载使用；独立仓库仍待 GitHub 建仓限流解除。**
 
-~~~powershell
-.\Install-Skills.ps1 -Skill marketing-ideas
-~~~
+[直接下载本技能 ZIP](https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-marketing-ideas.zip)，解压全部文件后双击 `Install-Windows.cmd`。这个 ZIP 只安装 `marketing-ideas`，已有同名技能会跳过。下文指向独立仓库的链接须等该仓库上线后才能使用。
+
+也可从 [团队合集](https://github.com/graceluo107-ai/codex-team-skills) 下载 ZIP，在合集目录执行 `.\Install-Skills.ps1 -Skill marketing-ideas`。
 
 > Skill 名称：`marketing-ideas` · 分类：增长与渠道  
 > 本仓库只包含这一项 Skill，可单独下载安装。
