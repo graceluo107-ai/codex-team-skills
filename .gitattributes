@@ -1,2 +1,3 @@
 # Preserve manifest SHA-256 values on Windows and all other platforms.
 skills/** -text
+packages/*.zip -text

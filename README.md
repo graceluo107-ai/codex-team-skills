@@ -1,5 +1,13 @@
 # Codex 团队 Skills 安装包
 
+<!-- STANDALONE-PACKAGES -->
+## 逐个下载，不必安装整套
+
+[打开全部 81 项技能目录](SKILLS.zh-CN.md)，逐项查看作用并下载。本次新增 [51 个单项 ZIP 安装包](packages/README.zh-CN.md)，供独立仓库尚未创建完成的技能先行下载使用。每个 ZIP 内都有中文说明和单独安装器。独立仓库状态与 ZIP 交付状态分开标注。
+
+<!-- /STANDALONE-PACKAGES -->
+
+
 <!-- INDIVIDUAL-SKILLS-NAV -->
 ## 按需安装：每项技能的中文作用和安装方法
 

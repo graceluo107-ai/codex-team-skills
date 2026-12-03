@@ -1,0 +1,770 @@
+{
+  "schema": 1,
+  "packages": [
+    {
+      "folder": "influencer-marketing",
+      "title": "达人与创作者合作",
+      "features": [
+        "筛选创作者",
+        "设计合作简报",
+        "明确披露与效果衡量"
+      ],
+      "filename": "skill-influencer-marketing.zip",
+      "bytes": 35999,
+      "sha256": "48ac07a58b07beb88f39af4b9a3402f1dae7e38daf791bad1dbbbf13140ee56d",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-influencer-marketing.zip",
+      "single_skill": true,
+      "file_hashes_verified": 7
+    },
+    {
+      "folder": "landing-page-design",
+      "title": "落地页结构与视觉设计",
+      "features": [
+        "梳理页面目标",
+        "设计转化文案和区块",
+        "落实布局与视觉规则"
+      ],
+      "filename": "skill-landing-page-design.zip",
+      "bytes": 15275,
+      "sha256": "e0690e52fa598079633e9196ce763075b875f6442da0a391a89f2db79ba4423d",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-landing-page-design.zip",
+      "single_skill": true,
+      "file_hashes_verified": 1
+    },
+    {
+      "folder": "last30days",
+      "title": "近 30 天热点与用户讨论研究",
+      "features": [
+        "研究近期话题",
+        "归纳真实讨论",
+        "区分新近证据和过时信息"
+      ],
+      "filename": "skill-last30days.zip",
+      "bytes": 1282773,
+      "sha256": "5c9a17cede0bb29126e8bad625fd6c9faf8cfc03a44810c8e76b8aab31d621a9",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-last30days.zip",
+      "single_skill": true,
+      "file_hashes_verified": 183
+    },
+    {
+      "folder": "launch",
+      "title": "新品与功能发布策划",
+      "features": [
+        "设计发布阶段",
+        "安排渠道和素材",
+        "制定发布后跟进"
+      ],
+      "filename": "skill-launch.zip",
+      "bytes": 22586,
+      "sha256": "e1b1c26d7b8504d4e69c89a258bd35786f0be3e359d0289a1525b3ed79326052",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-launch.zip",
+      "single_skill": true,
+      "file_hashes_verified": 5
+    },
+    {
+      "folder": "lead-magnets",
+      "title": "留资资料与引流赠品",
+      "features": [
+        "选择资料主题",
+        "设计下载价值",
+        "规划获取和后续触达"
+      ],
+      "filename": "skill-lead-magnets.zip",
+      "bytes": 30327,
+      "sha256": "4a921fffb4340b0863a488003d399a6a0f97118ab11f553ccebc2dc6023695bd",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-lead-magnets.zip",
+      "single_skill": true,
+      "file_hashes_verified": 8
+    },
+    {
+      "folder": "link-building",
+      "title": "外链与第三方提及建设",
+      "features": [
+        "寻找相关链接机会",
+        "设计可引用资产",
+        "安排外联和效果追踪"
+      ],
+      "filename": "skill-link-building.zip",
+      "bytes": 24191,
+      "sha256": "9c441955c54be7bf6379075011f01b972098be74768602bae2f896cd24d49ae6",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-link-building.zip",
+      "single_skill": true,
+      "file_hashes_verified": 6
+    },
+    {
+      "folder": "market-research",
+      "title": "通用市场与行业研究",
+      "features": [
+        "定义研究问题",
+        "比较市场与竞争",
+        "整理有来源的决策证据"
+      ],
+      "filename": "skill-market-research.zip",
+      "bytes": 8999,
+      "sha256": "9d19df8e26e385f41769c6e518dc105f0d64fdf89702f750d95ec484eb337da0",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-market-research.zip",
+      "single_skill": true,
+      "file_hashes_verified": 2
+    },
+    {
+      "folder": "market-research-reports",
+      "title": "可追溯市场研究报告",
+      "features": [
+        "建立来源清单",
+        "区分事实和假设",
+        "制作市场规模与敏感性情景"
+      ],
+      "filename": "skill-market-research-reports.zip",
+      "bytes": 83439,
+      "sha256": "cf8ab8f41da0c630b1afb89a1e1567c7dff0455865c84cbb14604e4539100a2d",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-market-research-reports.zip",
+      "single_skill": true,
+      "file_hashes_verified": 26
+    },
+    {
+      "folder": "marketing-council",
+      "title": "营销策略多视角评审",
+      "features": [
+        "模拟不同营销思想的评审视角",
+        "讨论取舍",
+        "整理行动建议"
+      ],
+      "filename": "skill-marketing-council.zip",
+      "bytes": 45293,
+      "sha256": "3e49278b36f33c318a5a7d54d1ede5ce00635b03cba2f9407e18986ad35a0cce",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-marketing-council.zip",
+      "single_skill": true,
+      "file_hashes_verified": 16
+    },
+    {
+      "folder": "marketing-ideas",
+      "title": "营销与增长创意",
+      "features": [
+        "提出适合产品的渠道想法",
+        "比较投入和回报假设",
+        "筛选可测试行动"
+      ],
+      "filename": "skill-marketing-ideas.zip",
+      "bytes": 22289,
+      "sha256": "c2ae326128112fe1efa734c7f3bc40f3f5e37e7744d01b45d85d218aa7bd19c7",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-marketing-ideas.zip",
+      "single_skill": true,
+      "file_hashes_verified": 5
+    },
+    {
+      "folder": "marketing-loops",
+      "title": "可重复营销工作流",
+      "features": [
+        "设计周期性营销流程",
+        "明确输入和检查点",
+        "规划反馈与迭代"
+      ],
+      "filename": "skill-marketing-loops.zip",
+      "bytes": 56518,
+      "sha256": "69bce555bc1c0cd0d383aa424176612ded9ebf4a9981529d1694d7d2fed37f27",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-marketing-loops.zip",
+      "single_skill": true,
+      "file_hashes_verified": 10
+    },
+    {
+      "folder": "marketing-plan",
+      "title": "综合营销计划",
+      "features": [
+        "梳理目标和受众",
+        "安排渠道与资源",
+        "制定阶段性执行和指标"
+      ],
+      "filename": "skill-marketing-plan.zip",
+      "bytes": 119758,
+      "sha256": "f7ac17a39856f20452031f48bc0c08d3553dd80a49f8d8281c18e85ce7f64bea",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-marketing-plan.zip",
+      "single_skill": true,
+      "file_hashes_verified": 17
+    },
+    {
+      "folder": "marketing-psychology",
+      "title": "营销心理与购买决策",
+      "features": [
+        "分析购买障碍",
+        "应用行为学原则",
+        "设计可验证的表达和呈现"
+      ],
+      "filename": "skill-marketing-psychology.zip",
+      "bytes": 18662,
+      "sha256": "d56290d8f5103aec00399cbd108b24f7fbf8444f28fddaf98e37c33af0dbd7a1",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-marketing-psychology.zip",
+      "single_skill": true,
+      "file_hashes_verified": 3
+    },
+    {
+      "folder": "meta-ads-5-step-workflow",
+      "title": "Meta 投流五步法总控",
+      "features": [
+        "依次组织调研、定位、算账、文案和设置",
+        "每步单独输出",
+        "逐步确认推进"
+      ],
+      "filename": "skill-meta-ads-5-step-workflow.zip",
+      "bytes": 9919,
+      "sha256": "f07fe19768b38122d9b39b6acb41f28a50e80123b2ed59c0c733f0ed2a323bd7",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-meta-ads-5-step-workflow.zip",
+      "single_skill": true,
+      "file_hashes_verified": 2
+    },
+    {
+      "folder": "offers",
+      "title": "销售方案与价值组合",
+      "features": [
+        "梳理价值主张",
+        "规划优惠、组合和保障",
+        "比较方案表达"
+      ],
+      "filename": "skill-offers.zip",
+      "bytes": 44403,
+      "sha256": "7c01cfafeca208647a8c8eb2de1d1afee0cb312d0015405d244c6243881b2ca1",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-offers.zip",
+      "single_skill": true,
+      "file_hashes_verified": 11
+    },
+    {
+      "folder": "onboarding",
+      "title": "新用户引导与激活",
+      "features": [
+        "诊断首次使用障碍",
+        "设计关键引导",
+        "缩短达成价值的步骤"
+      ],
+      "filename": "skill-onboarding.zip",
+      "bytes": 22993,
+      "sha256": "0d7a598c878bd13bcf48e9d0772b2545f360523ef7d3d39cfb3c156d05c3e6ae",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-onboarding.zip",
+      "single_skill": true,
+      "file_hashes_verified": 6
+    },
+    {
+      "folder": "paywalls",
+      "title": "订阅升级与付费墙",
+      "features": [
+        "分析升级动机",
+        "设计套餐限制表达",
+        "优化试用到付费流程"
+      ],
+      "filename": "skill-paywalls.zip",
+      "bytes": 18842,
+      "sha256": "872d1a5a23227877f61b31f3eca708d1ee501abaaa1ac549992f3eb550a9f1b8",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-paywalls.zip",
+      "single_skill": true,
+      "file_hashes_verified": 5
+    },
+    {
+      "folder": "popups",
+      "title": "弹窗与留资浮层",
+      "features": [
+        "选择触发场景",
+        "编写弹窗文案",
+        "评估干扰与转化取舍"
+      ],
+      "filename": "skill-popups.zip",
+      "bytes": 14842,
+      "sha256": "f865bf47825888604593265fab3059916bab1977d415d3cec59cddb5c157acfd",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-popups.zip",
+      "single_skill": true,
+      "file_hashes_verified": 3
+    },
+    {
+      "folder": "ppt-master",
+      "title": "PPT 制作、重建与模板填充",
+      "features": [
+        "生成和美化演示",
+        "重建页面视觉",
+        "按工作流填充原生 PPTX 模板"
+      ],
+      "filename": "skill-ppt-master.zip",
+      "bytes": 23502769,
+      "sha256": "918832f72de734ae6d1a73f66b22875ffaebeeeb1215b9a785c774a45198bd0e",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-ppt-master.zip",
+      "single_skill": true,
+      "file_hashes_verified": 13099
+    },
+    {
+      "folder": "pricing",
+      "title": "定价与套餐策略",
+      "features": [
+        "研究定价依据",
+        "比较套餐和价值指标",
+        "分析价格测试方案"
+      ],
+      "filename": "skill-pricing.zip",
+      "bytes": 29531,
+      "sha256": "626e8e340c3a70b0dee6b9bcc8cd57f160d2867bb8f269599f2fb48adc9a80d6",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-pricing.zip",
+      "single_skill": true,
+      "file_hashes_verified": 7
+    },
+    {
+      "folder": "product-marketing",
+      "title": "产品营销背景与定位档案",
+      "features": [
+        "整理 ICP 和价值主张",
+        "统一品牌语气",
+        "维护可供其他技能使用的背景文档"
+      ],
+      "filename": "skill-product-marketing.zip",
+      "bytes": 20193,
+      "sha256": "78b5aa47c4cd197283af7390d618e40db696c9ca3819ea96c6b004b511a6c650",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-product-marketing.zip",
+      "single_skill": true,
+      "file_hashes_verified": 4
+    },
+    {
+      "folder": "programmatic-seo",
+      "title": "规模化程序化 SEO",
+      "features": [
+        "设计页面模板",
+        "组织结构化数据",
+        "评估批量页面的差异和质量"
+      ],
+      "filename": "skill-programmatic-seo.zip",
+      "bytes": 20299,
+      "sha256": "158a4e67c955be757573ff5ef127d10f2bccf3e70fb59ca5bba635a68dd8e698",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-programmatic-seo.zip",
+      "single_skill": true,
+      "file_hashes_verified": 5
+    },
+    {
+      "folder": "prospecting",
+      "title": "销售线索寻找与筛选",
+      "features": [
+        "定义理想客户",
+        "研究候选企业",
+        "整理可追溯的线索和优先级"
+      ],
+      "filename": "skill-prospecting.zip",
+      "bytes": 62037,
+      "sha256": "22b1cdabb26d546378c0c4a55468d219baa9271cefdc33ee191641526a5a63e7",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-prospecting.zip",
+      "single_skill": true,
+      "file_hashes_verified": 13
+    },
+    {
+      "folder": "public-relations",
+      "title": "公关与媒体传播",
+      "features": [
+        "提炼新闻角度",
+        "研究媒体对象",
+        "编写有事实支持的媒体材料"
+      ],
+      "filename": "skill-public-relations.zip",
+      "bytes": 44500,
+      "sha256": "4b4d979c383675569eb1d6a8aaf8e237e427a1fe0381b28caf302184745686ef",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-public-relations.zip",
+      "single_skill": true,
+      "file_hashes_verified": 11
+    },
+    {
+      "folder": "reddit-community-builder",
+      "title": "Reddit 社区参与运营",
+      "features": [
+        "研究社区规则",
+        "规划有帮助的参与",
+        "准备教育帖、评论和 AMA"
+      ],
+      "filename": "skill-reddit-community-builder.zip",
+      "bytes": 12513,
+      "sha256": "d98298366d9192c8cd2f96746106effacb61a3d83f6253af7566f492e7b0ba7a",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-reddit-community-builder.zip",
+      "single_skill": true,
+      "file_hashes_verified": 4
+    },
+    {
+      "folder": "reddit-posts",
+      "title": "Reddit 帖子与评论写作",
+      "features": [
+        "适配社区语气",
+        "起草帖子和评论",
+        "检查内容价值和规则"
+      ],
+      "filename": "skill-reddit-posts.zip",
+      "bytes": 8961,
+      "sha256": "562d06bfd72366c18e9e6bbd2eb2c60aea29e357589afc7a8b8c2e10db66c639",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-reddit-posts.zip",
+      "single_skill": true,
+      "file_hashes_verified": 2
+    },
+    {
+      "folder": "referrals",
+      "title": "推荐与联盟增长计划",
+      "features": [
+        "设计推荐奖励",
+        "规划双边激励",
+        "安排防滥用和效果衡量"
+      ],
+      "filename": "skill-referrals.zip",
+      "bytes": 37606,
+      "sha256": "81a4c0fe40b2840442660fb708161514f93d72693d266053df7ae399c76d109c",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-referrals.zip",
+      "single_skill": true,
+      "file_hashes_verified": 10
+    },
+    {
+      "folder": "reverse-engineer-marketing",
+      "title": "竞品增长路径拆解",
+      "features": [
+        "重建公开增长路径",
+        "识别渠道和关键动作",
+        "区分证据与推测"
+      ],
+      "filename": "skill-reverse-engineer-marketing.zip",
+      "bytes": 184839,
+      "sha256": "6b829e85a6eab23d4257652e835e7a42a45e8eccb93ca0b56f6404878d500d81",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-reverse-engineer-marketing.zip",
+      "single_skill": true,
+      "file_hashes_verified": 44
+    },
+    {
+      "folder": "revops",
+      "title": "营收运营与线索交接",
+      "features": [
+        "定义线索阶段",
+        "安排评分和分配",
+        "核对营销与销售交接"
+      ],
+      "filename": "skill-revops.zip",
+      "bytes": 35144,
+      "sha256": "74cbb5dd6f6787ce2682dea37bd9fbe1dca1d873d35a071ee9b1afba170629af",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-revops.zip",
+      "single_skill": true,
+      "file_hashes_verified": 8
+    },
+    {
+      "folder": "sales-enablement",
+      "title": "销售资料与异议处理",
+      "features": [
+        "编写销售单页和提案",
+        "整理常见异议",
+        "准备演示与沟通材料"
+      ],
+      "filename": "skill-sales-enablement.zip",
+      "bytes": 42216,
+      "sha256": "960510c783f493649a5b41543d4fce30468bef43170f58c3bc34e1a82af6c629",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-sales-enablement.zip",
+      "single_skill": true,
+      "file_hashes_verified": 9
+    },
+    {
+      "folder": "schema",
+      "title": "网站结构化数据",
+      "features": [
+        "选择适用 schema",
+        "核对字段和页面事实",
+        "起草和检查 JSON-LD"
+      ],
+      "filename": "skill-schema.zip",
+      "bytes": 16938,
+      "sha256": "7b803615b6ccaa9fa9b9bd13bbde0f34d1ab48c9287b5395c6a2e867de7b3c87",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-schema.zip",
+      "single_skill": true,
+      "file_hashes_verified": 4
+    },
+    {
+      "folder": "seo-audit",
+      "title": "网站 SEO 审核",
+      "features": [
+        "检查技术和页面问题",
+        "分析索引与内容",
+        "安排修复优先级"
+      ],
+      "filename": "skill-seo-audit.zip",
+      "bytes": 42393,
+      "sha256": "1c546cdca5cf827797005f01b8c603285756325a11118b4bdb8e24e8e8b5b46f",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-seo-audit.zip",
+      "single_skill": true,
+      "file_hashes_verified": 10
+    },
+    {
+      "folder": "signup",
+      "title": "注册与试用转化优化",
+      "features": [
+        "诊断表单阻力",
+        "改进注册文案",
+        "规划减少流失的实验"
+      ],
+      "filename": "skill-signup.zip",
+      "bytes": 14378,
+      "sha256": "1b3a4d653aec245b3914d822633873d9bec4a7e772327e824a35ad43a89e8246",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-signup.zip",
+      "single_skill": true,
+      "file_hashes_verified": 3
+    },
+    {
+      "folder": "site-architecture",
+      "title": "网站架构与页面层级",
+      "features": [
+        "规划栏目和页面层级",
+        "安排 URL",
+        "设计内部链接关系"
+      ],
+      "filename": "skill-site-architecture.zip",
+      "bytes": 29141,
+      "sha256": "a517818af84ebc93936258f3e011b92f963b0a5659c39d18a481d3452f2aba4d",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-site-architecture.zip",
+      "single_skill": true,
+      "file_hashes_verified": 7
+    },
+    {
+      "folder": "sms",
+      "title": "短信与 WhatsApp 营销",
+      "features": [
+        "设计触达流程",
+        "编写简短消息",
+        "规划退订和许可要求"
+      ],
+      "filename": "skill-sms.zip",
+      "bytes": 37166,
+      "sha256": "58e9f5d8ad8396a09534c38261e0553aedbb75de044cee311f8fb189c1b362b8",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-sms.zip",
+      "single_skill": true,
+      "file_hashes_verified": 7
+    },
+    {
+      "folder": "social",
+      "title": "多平台社交内容运营",
+      "features": [
+        "规划选题日历",
+        "适配平台表达",
+        "起草帖文和互动内容"
+      ],
+      "filename": "skill-social.zip",
+      "bytes": 50085,
+      "sha256": "54122061e24e756aa7cf6b0f426b2afca672c16f54e7fc2afd5e7c7a5798b7d8",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-social.zip",
+      "single_skill": true,
+      "file_hashes_verified": 12
+    },
+    {
+      "folder": "step1-market-research",
+      "title": "Meta 第一步：市场调查",
+      "features": [
+        "研究市场和竞品",
+        "挖掘评论与痛点",
+        "寻找首批素材角度"
+      ],
+      "filename": "skill-step1-market-research.zip",
+      "bytes": 10089,
+      "sha256": "143a453af1750662d93a2d7eef8c546d5b25dfbe02f14b7921d98ac615beb897",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-step1-market-research.zip",
+      "single_skill": true,
+      "file_hashes_verified": 2
+    },
+    {
+      "folder": "step2-differentiation-positioning",
+      "title": "Meta 第二步：差异化定位",
+      "features": [
+        "基于调研提炼差异",
+        "研究客户回避心理",
+        "组织信息优先级"
+      ],
+      "filename": "skill-step2-differentiation-positioning.zip",
+      "bytes": 10480,
+      "sha256": "418ee2a98ab87cb1e806290af3dd1b27447205e7d42ecc018096e0d829e8b510",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-step2-differentiation-positioning.zip",
+      "single_skill": true,
+      "file_hashes_verified": 2
+    },
+    {
+      "folder": "step3-ad-performance-calculation",
+      "title": "Meta 第三步：广告盈亏计算",
+      "features": [
+        "计算 AOV 和盈亏平衡 ROAS",
+        "评估 CPA/CAC",
+        "分析利润与预算"
+      ],
+      "filename": "skill-step3-ad-performance-calculation.zip",
+      "bytes": 9542,
+      "sha256": "544c0b968ca8fe445a40955b567f39c8c0dad7052e0720039406670d5a040f97",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-step3-ad-performance-calculation.zip",
+      "single_skill": true,
+      "file_hashes_verified": 2
+    },
+    {
+      "folder": "step3-messaging-copywriting",
+      "title": "Messaging 文案系统",
+      "features": [
+        "把调研和定位转成信息",
+        "编写 hooks 和广告文案",
+        "规划文案测试"
+      ],
+      "filename": "skill-step3-messaging-copywriting.zip",
+      "bytes": 10741,
+      "sha256": "8783976351e9ed6a58c7a8d21620f79ccba95f1ec718f9ae8e95b04bc107db9e",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-step3-messaging-copywriting.zip",
+      "single_skill": true,
+      "file_hashes_verified": 2
+    },
+    {
+      "folder": "step4-winning-copywriting",
+      "title": "Meta 第四步：广告文案",
+      "features": [
+        "组织需求共鸣和卖点证据",
+        "编写正文、标题和 CTA",
+        "设计素材脚本"
+      ],
+      "filename": "skill-step4-winning-copywriting.zip",
+      "bytes": 9488,
+      "sha256": "01d1e0f246864dcba2fa3e724af9be0bb562f4e88d14574eba201b517e6ffcd2",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-step4-winning-copywriting.zip",
+      "single_skill": true,
+      "file_hashes_verified": 2
+    },
+    {
+      "folder": "step5-advantage-plus-setting",
+      "title": "Meta 第五步：Advantage+ 设置",
+      "features": [
+        "规划受众、版位和预算",
+        "核对 Pixel/CAPI",
+        "整理设置与优化步骤"
+      ],
+      "filename": "skill-step5-advantage-plus-setting.zip",
+      "bytes": 9839,
+      "sha256": "698ba998d014440b5ba109847497177120e2bcf62f1889a3acac4dd7f3c4b2a8",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-step5-advantage-plus-setting.zip",
+      "single_skill": true,
+      "file_hashes_verified": 2
+    },
+    {
+      "folder": "video",
+      "title": "营销视频策划与制作",
+      "features": [
+        "编写视频结构",
+        "选择可用视频工具",
+        "组织生成或程序化制作"
+      ],
+      "filename": "skill-video.zip",
+      "bytes": 36428,
+      "sha256": "be34d04176e70b82bf9666042b752746508b5e221ac359bb2cdc68b2ea8457da",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-video.zip",
+      "single_skill": true,
+      "file_hashes_verified": 7
+    },
+    {
+      "folder": "workctl",
+      "title": "Work Agent 商家运营工具",
+      "features": [
+        "发现当前可用命令",
+        "查询经营工具",
+        "按实时 schema 执行业务操作"
+      ],
+      "filename": "skill-workctl.zip",
+      "bytes": 44499,
+      "sha256": "15b03e96748df7a93f3955bd4ad53f921c9dcf81d21140ce96455cfba8593e3d",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-workctl.zip",
+      "single_skill": true,
+      "file_hashes_verified": 16
+    },
+    {
+      "folder": "baoyu-article-illustrator",
+      "title": "文章配图规划",
+      "features": [
+        "分析文章结构",
+        "确定配图位置",
+        "选择插图类型和视觉方向"
+      ],
+      "filename": "skill-baoyu-article-illustrator.zip",
+      "bytes": 77809,
+      "sha256": "32fbb8ddcec44154e61d8c64cfef9d36c7e531ac715f455d97c4705d9b334f8f",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-baoyu-article-illustrator.zip",
+      "single_skill": true,
+      "file_hashes_verified": 38
+    },
+    {
+      "folder": "baoyu-image-gen",
+      "title": "多服务 AI 图片生成",
+      "features": [
+        "整理生图提示",
+        "使用参考图",
+        "按已配置服务生成图片"
+      ],
+      "filename": "skill-baoyu-image-gen.zip",
+      "bytes": 133544,
+      "sha256": "b1e7555343bfd9316f9b2b9aa39d49c23c723cec6f89fd0f7313a79cf0e4a0c1",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-baoyu-image-gen.zip",
+      "single_skill": true,
+      "file_hashes_verified": 50
+    },
+    {
+      "folder": "baoyu-infographic",
+      "title": "信息图与知识可视化",
+      "features": [
+        "组织信息层级",
+        "选择布局与视觉风格",
+        "制作易读的信息图"
+      ],
+      "filename": "skill-baoyu-infographic.zip",
+      "bytes": 67321,
+      "sha256": "cd8c526e1da7d121e471bcb44ef913c6d09313e5aaa5fbca2a19d2d262ab2fda",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-baoyu-infographic.zip",
+      "single_skill": true,
+      "file_hashes_verified": 51
+    },
+    {
+      "folder": "codex-image-prompting",
+      "title": "Codex 图片提示词优化",
+      "features": [
+        "明确视觉需求",
+        "把想法整理成清晰提示词",
+        "使用可用原生工具生图或编辑"
+      ],
+      "filename": "skill-codex-image-prompting.zip",
+      "bytes": 24699,
+      "sha256": "c0f0bc3a58ffe33e6ca8f088e614bc070f1b219bafa1fe309cd82242a566137d",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-codex-image-prompting.zip",
+      "single_skill": true,
+      "file_hashes_verified": 6
+    },
+    {
+      "folder": "marketing-design",
+      "title": "品牌营销视觉素材",
+      "features": [
+        "规划品牌视觉",
+        "制作 Logo 或宣传视觉",
+        "组织多用途品牌素材"
+      ],
+      "filename": "skill-marketing-design.zip",
+      "bytes": 129041,
+      "sha256": "0ea72ca0d4aea6bfe362ec661040e9311de4f3085140c7317953b28e5ae97e99",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-marketing-design.zip",
+      "single_skill": true,
+      "file_hashes_verified": 40
+    },
+    {
+      "folder": "poster-design",
+      "title": "互动与动效海报",
+      "features": [
+        "建立海报视觉方向",
+        "实现 HTML/SVG",
+        "组织交互和动效"
+      ],
+      "filename": "skill-poster-design.zip",
+      "bytes": 11738694,
+      "sha256": "8e7271fd49905503ac7de158a611d70afd35474cc56894134f9cbff0d3adfc29",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-poster-design.zip",
+      "single_skill": true,
+      "file_hashes_verified": 190
+    },
+    {
+      "folder": "poster-generator",
+      "title": "产品与活动海报生成",
+      "features": [
+        "整理海报信息",
+        "设计构图和视觉层级",
+        "生成宣传海报"
+      ],
+      "filename": "skill-poster-generator.zip",
+      "bytes": 24475663,
+      "sha256": "25a07df8548ecdfd0ed3d0825deb69b27d0a77e3b18e6f74fa9dfa525c7177d8",
+      "url": "https://github.com/graceluo107-ai/codex-team-skills/raw/refs/heads/main/packages/skill-poster-generator.zip",
+      "single_skill": true,
+      "file_hashes_verified": 89
+    }
+  ]
+}
