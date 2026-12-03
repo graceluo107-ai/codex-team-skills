@@ -1,5 +1,13 @@
 # Codex 团队 Skills 安装包
 
+<!-- CHINESE-SKILL-FOLDERS -->
+## 直接按用途打开：51 个中文技能文件夹
+
+[点这里打开 51 项分项目录](单项技能/README.md)。每项一个中文文件夹，点进去就是用途、输入输出、调用示例、依赖和单项下载。不用先看英文名称猜作用。
+
+<!-- /CHINESE-SKILL-FOLDERS -->
+
+
 <!-- STANDALONE-PACKAGES -->
 ## 逐个下载，不必安装整套
 
