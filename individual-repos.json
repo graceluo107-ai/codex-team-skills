@@ -186,7 +186,7 @@
     "url": "https://github.com/graceluo107-ai/skill-dashi-ppt",
     "download": "https://github.com/graceluo107-ai/skill-dashi-ppt/archive/refs/heads/main.zip",
     "description": "Dashi PPT 演示制作：按视觉主题生成 HTML 演示；编辑页面；按工具能力导出 PPTX/PDF。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": true
   },
   {
     "folder": "design-taste-frontend",
@@ -195,7 +195,7 @@
     "url": "https://github.com/graceluo107-ai/skill-design-taste-frontend",
     "download": "https://github.com/graceluo107-ai/skill-design-taste-frontend/archive/refs/heads/main.zip",
     "description": "高质感前端与落地页设计：判断设计方向；优化排版、配色和交互；实现响应式前端。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": true
   },
   {
     "folder": "design-to-motion",
@@ -204,7 +204,7 @@
     "url": "https://github.com/graceluo107-ai/skill-design-to-motion",
     "download": "https://github.com/graceluo107-ai/skill-design-to-motion/archive/refs/heads/main.zip",
     "description": "静态设计转动效展示：还原静态视觉；设计进入和内容动效；按环境导出视频或 GIF。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": true
   },
   {
     "folder": "directory-submissions",
@@ -213,7 +213,7 @@
     "url": "https://github.com/graceluo107-ai/skill-directory-submissions",
     "download": "https://github.com/graceluo107-ai/skill-directory-submissions/archive/refs/heads/main.zip",
     "description": "产品目录收录与提交：寻找相关目录；整理提交资料；安排收录优先级和跟踪。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": true
   },
   {
     "folder": "dtc-market-research",
@@ -222,7 +222,7 @@
     "url": "https://github.com/graceluo107-ai/skill-dtc-market-research",
     "download": "https://github.com/graceluo107-ai/skill-dtc-market-research/archive/refs/heads/main.zip",
     "description": "跨境 DTC 选品调研：研究市场与竞品；分析痛点和利润假设；梳理合规、营销和物流。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": true
   },
   {
     "folder": "emails",
@@ -231,7 +231,7 @@
     "url": "https://github.com/graceluo107-ai/skill-emails",
     "download": "https://github.com/graceluo107-ai/skill-emails/archive/refs/heads/main.zip",
     "description": "电商与产品邮件流程：编写欢迎和弃购邮件；设计购买后触达；安排生命周期节奏。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": true
   },
   {
     "folder": "events",
@@ -240,7 +240,7 @@
     "url": "https://github.com/graceluo107-ai/skill-events",
     "download": "https://github.com/graceluo107-ai/skill-events/archive/refs/heads/main.zip",
     "description": "活动与线上研讨会营销：规划活动主题；设计报名和提醒；安排会后跟进。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": true
   },
   {
     "folder": "free-tools",
@@ -249,7 +249,7 @@
     "url": "https://github.com/graceluo107-ai/skill-free-tools",
     "download": "https://github.com/graceluo107-ai/skill-free-tools/archive/refs/heads/main.zip",
     "description": "免费工具获客策划：寻找工具型获客机会；评估价值与开发范围；规划搜索和线索收集。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": true
   },
   {
     "folder": "image",
@@ -258,7 +258,7 @@
     "url": "https://github.com/graceluo107-ai/skill-image",
     "download": "https://github.com/graceluo107-ai/skill-image/archive/refs/heads/main.zip",
     "description": "营销图片策划与制作：组织产品和社交视觉；规划构图与文案；调用可用图片工具。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": true
   },
   {
     "folder": "independent-site-seo-geo",
@@ -267,7 +267,7 @@
     "url": "https://github.com/graceluo107-ai/skill-independent-site-seo-geo",
     "download": "https://github.com/graceluo107-ai/skill-independent-site-seo-geo/archive/refs/heads/main.zip",
     "description": "独立站 SEO/GEO 执行体系：诊断站点结构；映射关键词到页面；制定内容、内链和执行计划。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": true
   },
   {
     "folder": "influencer-marketing",

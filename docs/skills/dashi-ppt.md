@@ -1,11 +1,5 @@
 # Dashi PPT 演示制作
 
-独立仓库尚待 GitHub 创建限流解除；以下独立仓库链接上线后生效。当前可从 [团队合集](https://github.com/graceluo107-ai/codex-team-skills) 下载 ZIP 并解压，在合集目录只安装本项：
-
-~~~powershell
-.\Install-Skills.ps1 -Skill dashi-ppt
-~~~
-
 > Skill 名称：`dashi-ppt` · 分类：设计与演示  
 > 本仓库只包含这一项 Skill，可单独下载安装。
 

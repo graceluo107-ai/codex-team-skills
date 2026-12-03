@@ -2,7 +2,7 @@
 
 每项技能都有单独的中文说明和安装方法。点击名称查看作用、示例与依赖。
 
-当前已上线独立仓库：**20/81**。其余独立安装包已在本地准备完成，正在分批上传。未上线项提供合集内只安装该项的备用方法。
+当前已上线独立仓库：**30/81**。其余独立安装包已在本地准备完成，正在分批上传。未上线项提供合集内只安装该项的备用方法。
 
 ## 实验与数据
 
@@ -43,7 +43,7 @@
 | [内容策略与选题规划](docs/skills/content-strategy.md) | 确定内容支柱；设计主题集群；安排选题优先级 | [进入仓库](https://github.com/graceluo107-ai/skill-content-strategy) |
 | [营销文案校改](docs/skills/copy-editing.md) | 检查表达和逻辑；压缩冗余内容；统一语气与事实口径 | [进入仓库](https://github.com/graceluo107-ai/skill-copy-editing) |
 | [网站与落地页文案](docs/skills/copywriting.md) | 梳理价值主张；编写标题、卖点和 CTA；安排页面信息层级 | [进入仓库](https://github.com/graceluo107-ai/skill-copywriting) |
-| [独立站 SEO/GEO 执行体系](docs/skills/independent-site-seo-geo.md) | 诊断站点结构；映射关键词到页面；制定内容、内链和执行计划 | 尚未上线 |
+| [独立站 SEO/GEO 执行体系](docs/skills/independent-site-seo-geo.md) | 诊断站点结构；映射关键词到页面；制定内容、内链和执行计划 | [进入仓库](https://github.com/graceluo107-ai/skill-independent-site-seo-geo) |
 | [外链与第三方提及建设](docs/skills/link-building.md) | 寻找相关链接机会；设计可引用资产；安排外联和效果追踪 | 尚未上线 |
 | [规模化程序化 SEO](docs/skills/programmatic-seo.md) | 设计页面模板；组织结构化数据；评估批量页面的差异和质量 | 尚未上线 |
 | [Reddit 帖子与评论写作](docs/skills/reddit-posts.md) | 适配社区语气；起草帖子和评论；检查内容价值和规则 | 尚未上线 |
@@ -57,7 +57,7 @@
 | 技能与说明 | 主要作用 | 独立仓库 |
 |---|---|---|
 | [流失预防与挽回](docs/skills/churn-prevention.md) | 分析取消原因；设计留存和暂停方案；规划扣款失败挽回 | [进入仓库](https://github.com/graceluo107-ai/skill-churn-prevention) |
-| [电商与产品邮件流程](docs/skills/emails.md) | 编写欢迎和弃购邮件；设计购买后触达；安排生命周期节奏 | 尚未上线 |
+| [电商与产品邮件流程](docs/skills/emails.md) | 编写欢迎和弃购邮件；设计购买后触达；安排生命周期节奏 | [进入仓库](https://github.com/graceluo107-ai/skill-emails) |
 | [新用户引导与激活](docs/skills/onboarding.md) | 诊断首次使用障碍；设计关键引导；缩短达成价值的步骤 | 尚未上线 |
 | [推荐与联盟增长计划](docs/skills/referrals.md) | 设计推荐奖励；规划双边激励；安排防滥用和效果衡量 | 尚未上线 |
 | [短信与 WhatsApp 营销](docs/skills/sms.md) | 设计触达流程；编写简短消息；规划退订和许可要求 | 尚未上线 |
@@ -68,9 +68,9 @@
 |---|---|---|
 | [联合营销与合作伙伴](docs/skills/co-marketing.md) | 筛选合作对象；设计联合活动；明确双方价值和分工 | [进入仓库](https://github.com/graceluo107-ai/skill-co-marketing) |
 | [社群营销与运营](docs/skills/community-marketing.md) | 规划社群定位；设计参与活动；建立成员反馈和增长机制 | [进入仓库](https://github.com/graceluo107-ai/skill-community-marketing) |
-| [产品目录收录与提交](docs/skills/directory-submissions.md) | 寻找相关目录；整理提交资料；安排收录优先级和跟踪 | 尚未上线 |
-| [活动与线上研讨会营销](docs/skills/events.md) | 规划活动主题；设计报名和提醒；安排会后跟进 | 尚未上线 |
-| [免费工具获客策划](docs/skills/free-tools.md) | 寻找工具型获客机会；评估价值与开发范围；规划搜索和线索收集 | 尚未上线 |
+| [产品目录收录与提交](docs/skills/directory-submissions.md) | 寻找相关目录；整理提交资料；安排收录优先级和跟踪 | [进入仓库](https://github.com/graceluo107-ai/skill-directory-submissions) |
+| [活动与线上研讨会营销](docs/skills/events.md) | 规划活动主题；设计报名和提醒；安排会后跟进 | [进入仓库](https://github.com/graceluo107-ai/skill-events) |
+| [免费工具获客策划](docs/skills/free-tools.md) | 寻找工具型获客机会；评估价值与开发范围；规划搜索和线索收集 | [进入仓库](https://github.com/graceluo107-ai/skill-free-tools) |
 | [达人与创作者合作](docs/skills/influencer-marketing.md) | 筛选创作者；设计合作简报；明确披露与效果衡量 | 尚未上线 |
 | [新品与功能发布策划](docs/skills/launch.md) | 设计发布阶段；安排渠道和素材；制定发布后跟进 | 尚未上线 |
 | [留资资料与引流赠品](docs/skills/lead-magnets.md) | 选择资料主题；设计下载价值；规划获取和后续触达 | 尚未上线 |
@@ -95,7 +95,7 @@
 |---|---|---|
 | [竞品网站画像](docs/skills/competitor-profiling.md) | 研究竞品网站；整理产品与定位；比较营销和转化路径 | [进入仓库](https://github.com/graceluo107-ai/skill-competitor-profiling) |
 | [消费者研究与评论分析](docs/skills/customer-research.md) | 分析访谈和评论；识别购买动机及顾虑；提炼用户用语 | [进入仓库](https://github.com/graceluo107-ai/skill-customer-research) |
-| [跨境 DTC 选品调研](docs/skills/dtc-market-research.md) | 研究市场与竞品；分析痛点和利润假设；梳理合规、营销和物流 | 尚未上线 |
+| [跨境 DTC 选品调研](docs/skills/dtc-market-research.md) | 研究市场与竞品；分析痛点和利润假设；梳理合规、营销和物流 | [进入仓库](https://github.com/graceluo107-ai/skill-dtc-market-research) |
 | [近 30 天热点与用户讨论研究](docs/skills/last30days.md) | 研究近期话题；归纳真实讨论；区分新近证据和过时信息 | 尚未上线 |
 | [通用市场与行业研究](docs/skills/market-research.md) | 定义研究问题；比较市场与竞争；整理有来源的决策证据 | 尚未上线 |
 | [可追溯市场研究报告](docs/skills/market-research-reports.md) | 建立来源清单；区分事实和假设；制作市场规模与敏感性情景 | 尚未上线 |
@@ -109,9 +109,9 @@
 
 | 技能与说明 | 主要作用 | 独立仓库 |
 |---|---|---|
-| [Dashi PPT 演示制作](docs/skills/dashi-ppt.md) | 按视觉主题生成 HTML 演示；编辑页面；按工具能力导出 PPTX/PDF | 尚未上线 |
-| [高质感前端与落地页设计](docs/skills/design-taste-frontend.md) | 判断设计方向；优化排版、配色和交互；实现响应式前端 | 尚未上线 |
-| [静态设计转动效展示](docs/skills/design-to-motion.md) | 还原静态视觉；设计进入和内容动效；按环境导出视频或 GIF | 尚未上线 |
+| [Dashi PPT 演示制作](docs/skills/dashi-ppt.md) | 按视觉主题生成 HTML 演示；编辑页面；按工具能力导出 PPTX/PDF | [进入仓库](https://github.com/graceluo107-ai/skill-dashi-ppt) |
+| [高质感前端与落地页设计](docs/skills/design-taste-frontend.md) | 判断设计方向；优化排版、配色和交互；实现响应式前端 | [进入仓库](https://github.com/graceluo107-ai/skill-design-taste-frontend) |
+| [静态设计转动效展示](docs/skills/design-to-motion.md) | 还原静态视觉；设计进入和内容动效；按环境导出视频或 GIF | [进入仓库](https://github.com/graceluo107-ai/skill-design-to-motion) |
 | [落地页结构与视觉设计](docs/skills/landing-page-design.md) | 梳理页面目标；设计转化文案和区块；落实布局与视觉规则 | 尚未上线 |
 | [PPT 制作、重建与模板填充](docs/skills/ppt-master.md) | 生成和美化演示；重建页面视觉；按工作流填充原生 PPTX 模板 | 尚未上线 |
 | [互动与动效海报](docs/skills/poster-design.md) | 建立海报视觉方向；实现 HTML/SVG；组织交互和动效 | 尚未上线 |
@@ -120,7 +120,7 @@
 
 | 技能与说明 | 主要作用 | 独立仓库 |
 |---|---|---|
-| [营销图片策划与制作](docs/skills/image.md) | 组织产品和社交视觉；规划构图与文案；调用可用图片工具 | 尚未上线 |
+| [营销图片策划与制作](docs/skills/image.md) | 组织产品和社交视觉；规划构图与文案；调用可用图片工具 | [进入仓库](https://github.com/graceluo107-ai/skill-image) |
 | [营销视频策划与制作](docs/skills/video.md) | 编写视频结构；选择可用视频工具；组织生成或程序化制作 | 尚未上线 |
 | [文章配图规划](docs/skills/baoyu-article-illustrator.md) | 分析文章结构；确定配图位置；选择插图类型和视觉方向 | 尚未上线 |
 | [多服务 AI 图片生成](docs/skills/baoyu-image-gen.md) | 整理生图提示；使用参考图；按已配置服务生成图片 | 尚未上线 |
