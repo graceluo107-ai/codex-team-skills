@@ -1,11 +1,5 @@
 # B2B 冷邮件与跟进
 
-独立仓库尚待 GitHub 创建限流解除；以下独立仓库链接上线后生效。当前可从 [团队合集](https://github.com/graceluo107-ai/codex-team-skills) 下载 ZIP 并解压，在合集目录只安装本项：
-
-~~~powershell
-.\Install-Skills.ps1 -Skill cold-email
-~~~
-
 > Skill 名称：`cold-email` · 分类：销售与获客  
 > 本仓库只包含这一项 Skill，可单独下载安装。
 

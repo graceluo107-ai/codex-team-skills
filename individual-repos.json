@@ -96,7 +96,7 @@
     "url": "https://github.com/graceluo107-ai/skill-cold-email",
     "download": "https://github.com/graceluo107-ai/skill-cold-email/archive/refs/heads/main.zip",
     "description": "B2B 冷邮件与跟进：编写首封开发信；设计跟进节奏；建议发送和回复处理。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": true
   },
   {
     "folder": "community-marketing",
@@ -105,7 +105,7 @@
     "url": "https://github.com/graceluo107-ai/skill-community-marketing",
     "download": "https://github.com/graceluo107-ai/skill-community-marketing/archive/refs/heads/main.zip",
     "description": "社群营销与运营：规划社群定位；设计参与活动；建立成员反馈和增长机制。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": true
   },
   {
     "folder": "competitor-profiling",
@@ -114,7 +114,7 @@
     "url": "https://github.com/graceluo107-ai/skill-competitor-profiling",
     "download": "https://github.com/graceluo107-ai/skill-competitor-profiling/archive/refs/heads/main.zip",
     "description": "竞品网站画像：研究竞品网站；整理产品与定位；比较营销和转化路径。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": true
   },
   {
     "folder": "competitors",
@@ -123,7 +123,7 @@
     "url": "https://github.com/graceluo107-ai/skill-competitors",
     "download": "https://github.com/graceluo107-ai/skill-competitors/archive/refs/heads/main.zip",
     "description": "竞品对比与替代页面：规划 vs 和 alternative 页面；组织差异化证据；撰写买家对比内容。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": true
   },
   {
     "folder": "content-strategy",
@@ -132,7 +132,7 @@
     "url": "https://github.com/graceluo107-ai/skill-content-strategy",
     "download": "https://github.com/graceluo107-ai/skill-content-strategy/archive/refs/heads/main.zip",
     "description": "内容策略与选题规划：确定内容支柱；设计主题集群；安排选题优先级。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": true
   },
   {
     "folder": "conversion-tracking",
@@ -141,7 +141,7 @@
     "url": "https://github.com/graceluo107-ai/skill-conversion-tracking",
     "download": "https://github.com/graceluo107-ai/skill-conversion-tracking/archive/refs/heads/main.zip",
     "description": "广告转化追踪核对：设计购买和表单追踪；检查 Pixel/CAPI/GTM；核对事件是否正确传送。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": true
   },
   {
     "folder": "copy-editing",
@@ -150,7 +150,7 @@
     "url": "https://github.com/graceluo107-ai/skill-copy-editing",
     "download": "https://github.com/graceluo107-ai/skill-copy-editing/archive/refs/heads/main.zip",
     "description": "营销文案校改：检查表达和逻辑；压缩冗余内容；统一语气与事实口径。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": true
   },
   {
     "folder": "copywriting",
@@ -159,7 +159,7 @@
     "url": "https://github.com/graceluo107-ai/skill-copywriting",
     "download": "https://github.com/graceluo107-ai/skill-copywriting/archive/refs/heads/main.zip",
     "description": "网站与落地页文案：梳理价值主张；编写标题、卖点和 CTA；安排页面信息层级。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": true
   },
   {
     "folder": "cro",
@@ -168,7 +168,7 @@
     "url": "https://github.com/graceluo107-ai/skill-cro",
     "download": "https://github.com/graceluo107-ai/skill-cro/archive/refs/heads/main.zip",
     "description": "页面转化率优化：诊断页面阻力；检查购买路径；提出有优先级的改进和实验。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": true
   },
   {
     "folder": "customer-research",
@@ -177,7 +177,7 @@
     "url": "https://github.com/graceluo107-ai/skill-customer-research",
     "download": "https://github.com/graceluo107-ai/skill-customer-research/archive/refs/heads/main.zip",
     "description": "消费者研究与评论分析：分析访谈和评论；识别购买动机及顾虑；提炼用户用语。含中文说明、示例和单独安装器。",
-    "published": false
+    "published": true
   },
   {
     "folder": "dashi-ppt",
